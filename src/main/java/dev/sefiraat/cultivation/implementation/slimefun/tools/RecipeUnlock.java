@@ -34,6 +34,10 @@ public class RecipeUnlock extends SlimefunItem {
         addItemHandler(getItemHandler());
     }
 
+    /**
+     * @implNote The script is taken by clearing the hand: on 1.9 and 1.10 a live stack set to amount 0 stays held,
+     *           so one script could be read forever (see core's {@code InventoryCompat#consumeSlot}).
+     */
     @Nonnull
     public ItemUseHandler getItemHandler() {
         return playerRightClickEvent -> {
@@ -50,7 +54,7 @@ public class RecipeUnlock extends SlimefunItem {
             StatisticUtils.unlockDiscovery(player, possibleId);
             String message = Messages.get(player, "knowledge-script.learned", "You have learned how to breed %plant%.")
                 .replace("%plant%", Slimefun.getItemTranslationService().getName(player, slimefunItem) + Theme.SUCCESS);
-            itemStack.setAmount(0);
+            player.getInventory().setItemInMainHand(null);
             player.sendMessage(Theme.SUCCESS.apply(message));
         };
     }
