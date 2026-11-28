@@ -350,7 +350,7 @@ CLT_BLENDED_JUNIPER_BERRY:
   type:
   - '&7&oНуспроизвод'
 CLT_BLENDED_KAFFIR_LIME:
-  name: Блендирани лист кафир лимете
+  name: Блендирани лист макрут лимете
   type:
   - '&7&oНуспроизвод'
 CLT_BLENDED_KALE:
@@ -866,7 +866,7 @@ CLT_BOILED_JUNIPER_BERRY:
   type:
   - '&7&oНуспроизвод'
 CLT_BOILED_KAFFIR_LIME:
-  name: Кувани лист кафир лимете
+  name: Кувани лист макрут лимете
   type:
   - '&7&oНуспроизвод'
 CLT_BOILED_KALE:
@@ -1408,7 +1408,7 @@ CLT_BUSH_JUNIPER_BERRY:
   description:
   - На жбуну тако сладак, а осушен љут као бибер.
 CLT_BUSH_KAFFIR_LIME:
-  name: Жбун кафир лимете
+  name: Жбун макрут лимете
   type:
   - '&7&oЖбун'
   description:
@@ -2075,7 +2075,7 @@ CLT_CHOPPED_JUNIPER_BERRY:
   type:
   - '&7&oНуспроизвод'
 CLT_CHOPPED_KAFFIR_LIME:
-  name: Сецкани лист кафир лимете
+  name: Сецкани лист макрут лимете
   type:
   - '&7&oНуспроизвод'
 CLT_CHOPPED_KALE:
@@ -2782,7 +2782,7 @@ CLT_FRIED_JUNIPER_BERRY:
   type:
   - '&7&oНуспроизвод'
 CLT_FRIED_KAFFIR_LIME:
-  name: Пржени лист кафир лимете
+  name: Пржени лист макрут лимете
   type:
   - '&7&oНуспроизвод'
 CLT_FRIED_KALE:
@@ -3369,7 +3369,7 @@ CLT_GRILLED_JUNIPER_BERRY:
   type:
   - '&7&oНуспроизвод'
 CLT_GRILLED_KAFFIR_LIME:
-  name: Гриловани лист кафир лимете
+  name: Гриловани лист макрут лимете
   type:
   - '&7&oНуспроизвод'
 CLT_GRILLED_KALE:
@@ -3887,7 +3887,7 @@ CLT_GROUND_JUNIPER_BERRY:
   type:
   - '&7&oНуспроизвод'
 CLT_GROUND_KAFFIR_LIME:
-  name: Млевени лист кафир лимете
+  name: Млевени лист макрут лимете
   type:
   - '&7&oНуспроизвод'
 CLT_GROUND_KALE:
@@ -4194,7 +4194,7 @@ CLT_JUNIPER_BERRY:
   description:
   - Осушено до љутог савршенства.
 CLT_KAFFIR_LIME:
-  name: Лист кафир лимете
+  name: Лист макрут лимете
   type:
   - '&7&oПлод'
   description:
@@ -4606,7 +4606,7 @@ CLT_MASHED_JUNIPER_BERRY:
   type:
   - '&7&oНуспроизвод'
 CLT_MASHED_KAFFIR_LIME:
-  name: Гњечени лист кафир лимете
+  name: Гњечени лист макрут лимете
   type:
   - '&7&oНуспроизвод'
 CLT_MASHED_KALE:
@@ -6119,7 +6119,7 @@ CLT_SLICED_JUNIPER_BERRY:
   type:
   - '&7&oНуспроизвод'
 CLT_SLICED_KAFFIR_LIME:
-  name: Резани лист кафир лимете
+  name: Резани лист макрут лимете
   type:
   - '&7&oНуспроизвод'
 CLT_SLICED_KALE:

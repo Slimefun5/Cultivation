@@ -350,7 +350,7 @@ CLT_BLENDED_JUNIPER_BERRY:
   type:
   - '&7&oSottoprodotto'
 CLT_BLENDED_KAFFIR_LIME:
-  name: Foglia di lime kaffir frullata
+  name: Foglia di lime makrut frullata
   type:
   - '&7&oSottoprodotto'
 CLT_BLENDED_KALE:
@@ -866,7 +866,7 @@ CLT_BOILED_JUNIPER_BERRY:
   type:
   - '&7&oSottoprodotto'
 CLT_BOILED_KAFFIR_LIME:
-  name: Foglia di lime kaffir bollita
+  name: Foglia di lime makrut bollita
   type:
   - '&7&oSottoprodotto'
 CLT_BOILED_KALE:
@@ -1408,7 +1408,7 @@ CLT_BUSH_JUNIPER_BERRY:
   description:
   - Dolcissimo sul cespuglio, pepato una volta essiccato.
 CLT_BUSH_KAFFIR_LIME:
-  name: Cespuglio di lime kaffir
+  name: Cespuglio di lime makrut
   type:
   - '&7&oCespuglio'
   description:
@@ -2075,7 +2075,7 @@ CLT_CHOPPED_JUNIPER_BERRY:
   type:
   - '&7&oSottoprodotto'
 CLT_CHOPPED_KAFFIR_LIME:
-  name: Foglia di lime kaffir tritata
+  name: Foglia di lime makrut tritata
   type:
   - '&7&oSottoprodotto'
 CLT_CHOPPED_KALE:
@@ -2782,7 +2782,7 @@ CLT_FRIED_JUNIPER_BERRY:
   type:
   - '&7&oSottoprodotto'
 CLT_FRIED_KAFFIR_LIME:
-  name: Foglia di lime kaffir fritta
+  name: Foglia di lime makrut fritta
   type:
   - '&7&oSottoprodotto'
 CLT_FRIED_KALE:
@@ -3369,7 +3369,7 @@ CLT_GRILLED_JUNIPER_BERRY:
   type:
   - '&7&oSottoprodotto'
 CLT_GRILLED_KAFFIR_LIME:
-  name: Foglia di lime kaffir grigliata
+  name: Foglia di lime makrut grigliata
   type:
   - '&7&oSottoprodotto'
 CLT_GRILLED_KALE:
@@ -3887,7 +3887,7 @@ CLT_GROUND_JUNIPER_BERRY:
   type:
   - '&7&oSottoprodotto'
 CLT_GROUND_KAFFIR_LIME:
-  name: Foglia di lime kaffir macinata
+  name: Foglia di lime makrut macinata
   type:
   - '&7&oSottoprodotto'
 CLT_GROUND_KALE:
@@ -4194,7 +4194,7 @@ CLT_JUNIPER_BERRY:
   description:
   - Essiccato fino a una perfezione pepata.
 CLT_KAFFIR_LIME:
-  name: Foglia di lime kaffir
+  name: Foglia di lime makrut
   type:
   - '&7&oRaccolto'
   description:
@@ -4606,7 +4606,7 @@ CLT_MASHED_JUNIPER_BERRY:
   type:
   - '&7&oSottoprodotto'
 CLT_MASHED_KAFFIR_LIME:
-  name: Foglia di lime kaffir schiacciata
+  name: Foglia di lime makrut schiacciata
   type:
   - '&7&oSottoprodotto'
 CLT_MASHED_KALE:
@@ -6119,7 +6119,7 @@ CLT_SLICED_JUNIPER_BERRY:
   type:
   - '&7&oSottoprodotto'
 CLT_SLICED_KAFFIR_LIME:
-  name: Foglia di lime kaffir affettata
+  name: Foglia di lime makrut affettata
   type:
   - '&7&oSottoprodotto'
 CLT_SLICED_KALE:

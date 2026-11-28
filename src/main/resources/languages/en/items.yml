@@ -425,7 +425,7 @@ CLT_BLENDED_JUNIPER_BERRY:
     - '&7&oBy-Product'
 
 CLT_BLENDED_KAFFIR_LIME:
-  name: 'Blended Kaffir Lime Leaf'
+  name: 'Blended Makrut Lime Leaf'
   type:
     - '&7&oBy-Product'
 
@@ -1069,7 +1069,7 @@ CLT_BOILED_JUNIPER_BERRY:
     - '&7&oBy-Product'
 
 CLT_BOILED_KAFFIR_LIME:
-  name: 'Boiled Kaffir Lime Leaf'
+  name: 'Boiled Makrut Lime Leaf'
   type:
     - '&7&oBy-Product'
 
@@ -1720,7 +1720,7 @@ CLT_BUSH_JUNIPER_BERRY:
     - 'So sweet on the bush, peppery when dried.'
 
 CLT_BUSH_KAFFIR_LIME:
-  name: 'Kaffir Lime Bush'
+  name: 'Makrut Lime Bush'
   type:
     - '&7&oBush'
   description:
@@ -2509,7 +2509,7 @@ CLT_CHOPPED_JUNIPER_BERRY:
     - '&7&oBy-Product'
 
 CLT_CHOPPED_KAFFIR_LIME:
-  name: 'Chopped Kaffir Lime Leaf'
+  name: 'Chopped Makrut Lime Leaf'
   type:
     - '&7&oBy-Product'
 
@@ -3402,7 +3402,7 @@ CLT_FRIED_JUNIPER_BERRY:
     - '&7&oBy-Product'
 
 CLT_FRIED_KAFFIR_LIME:
-  name: 'Fried Kaffir Lime Leaf'
+  name: 'Fried Makrut Lime Leaf'
   type:
     - '&7&oBy-Product'
 
@@ -4127,7 +4127,7 @@ CLT_GRILLED_JUNIPER_BERRY:
     - '&7&oBy-Product'
 
 CLT_GRILLED_KAFFIR_LIME:
-  name: 'Grilled Kaffir Lime Leaf'
+  name: 'Grilled Makrut Lime Leaf'
   type:
     - '&7&oBy-Product'
 
@@ -4773,7 +4773,7 @@ CLT_GROUND_JUNIPER_BERRY:
     - '&7&oBy-Product'
 
 CLT_GROUND_KAFFIR_LIME:
-  name: 'Ground Kaffir Lime Leaf'
+  name: 'Ground Makrut Lime Leaf'
   type:
     - '&7&oBy-Product'
 
@@ -5154,7 +5154,7 @@ CLT_JUNIPER_BERRY:
     - 'Dried to a peppery perfection.'
 
 CLT_KAFFIR_LIME:
-  name: 'Kaffir Lime Leaf'
+  name: 'Makrut Lime Leaf'
   type:
     - '&7&oProduce'
   description:
@@ -5656,7 +5656,7 @@ CLT_MASHED_JUNIPER_BERRY:
     - '&7&oBy-Product'
 
 CLT_MASHED_KAFFIR_LIME:
-  name: 'Mashed Kaffir Lime Leaf'
+  name: 'Mashed Makrut Lime Leaf'
   type:
     - '&7&oBy-Product'
 
@@ -7451,7 +7451,7 @@ CLT_SLICED_JUNIPER_BERRY:
     - '&7&oBy-Product'
 
 CLT_SLICED_KAFFIR_LIME:
-  name: 'Sliced Kaffir Lime Leaf'
+  name: 'Sliced Makrut Lime Leaf'
   type:
     - '&7&oBy-Product'
 

@@ -350,7 +350,7 @@ CLT_BLENDED_JUNIPER_BERRY:
   type:
   - '&7&oPhụ phẩm'
 CLT_BLENDED_KAFFIR_LIME:
-  name: Lá chanh kaffir xay nhuyễn
+  name: Lá chanh makrut xay nhuyễn
   type:
   - '&7&oPhụ phẩm'
 CLT_BLENDED_KALE:
@@ -866,7 +866,7 @@ CLT_BOILED_JUNIPER_BERRY:
   type:
   - '&7&oPhụ phẩm'
 CLT_BOILED_KAFFIR_LIME:
-  name: Lá chanh kaffir luộc
+  name: Lá chanh makrut luộc
   type:
   - '&7&oPhụ phẩm'
 CLT_BOILED_KALE:
@@ -1408,7 +1408,7 @@ CLT_BUSH_JUNIPER_BERRY:
   description:
   - Ngọt ngào khi trên cây, cay nồng khi phơi khô.
 CLT_BUSH_KAFFIR_LIME:
-  name: Bụi chanh kaffir
+  name: Bụi chanh makrut
   type:
   - '&7&oBụi cây'
   description:
@@ -2075,7 +2075,7 @@ CLT_CHOPPED_JUNIPER_BERRY:
   type:
   - '&7&oPhụ phẩm'
 CLT_CHOPPED_KAFFIR_LIME:
-  name: Lá chanh kaffir băm
+  name: Lá chanh makrut băm
   type:
   - '&7&oPhụ phẩm'
 CLT_CHOPPED_KALE:
@@ -2782,7 +2782,7 @@ CLT_FRIED_JUNIPER_BERRY:
   type:
   - '&7&oPhụ phẩm'
 CLT_FRIED_KAFFIR_LIME:
-  name: Lá chanh kaffir chiên
+  name: Lá chanh makrut chiên
   type:
   - '&7&oPhụ phẩm'
 CLT_FRIED_KALE:
@@ -3369,7 +3369,7 @@ CLT_GRILLED_JUNIPER_BERRY:
   type:
   - '&7&oPhụ phẩm'
 CLT_GRILLED_KAFFIR_LIME:
-  name: Lá chanh kaffir nướng
+  name: Lá chanh makrut nướng
   type:
   - '&7&oPhụ phẩm'
 CLT_GRILLED_KALE:
@@ -3887,7 +3887,7 @@ CLT_GROUND_JUNIPER_BERRY:
   type:
   - '&7&oPhụ phẩm'
 CLT_GROUND_KAFFIR_LIME:
-  name: Lá chanh kaffir giã
+  name: Lá chanh makrut giã
   type:
   - '&7&oPhụ phẩm'
 CLT_GROUND_KALE:
@@ -4194,7 +4194,7 @@ CLT_JUNIPER_BERRY:
   description:
   - Phơi khô đến độ cay hoàn hảo.
 CLT_KAFFIR_LIME:
-  name: Lá chanh kaffir
+  name: Lá chanh makrut
   type:
   - '&7&oNông sản'
   description:
@@ -4606,7 +4606,7 @@ CLT_MASHED_JUNIPER_BERRY:
   type:
   - '&7&oPhụ phẩm'
 CLT_MASHED_KAFFIR_LIME:
-  name: Lá chanh kaffir nghiền
+  name: Lá chanh makrut nghiền
   type:
   - '&7&oPhụ phẩm'
 CLT_MASHED_KALE:
@@ -6119,7 +6119,7 @@ CLT_SLICED_JUNIPER_BERRY:
   type:
   - '&7&oPhụ phẩm'
 CLT_SLICED_KAFFIR_LIME:
-  name: Lá chanh kaffir thái lát
+  name: Lá chanh makrut thái lát
   type:
   - '&7&oPhụ phẩm'
 CLT_SLICED_KALE:

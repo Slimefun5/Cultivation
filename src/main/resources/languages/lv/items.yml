@@ -350,7 +350,7 @@ CLT_BLENDED_JUNIPER_BERRY:
   type:
   - '&7&oBlakusprodukts'
 CLT_BLENDED_KAFFIR_LIME:
-  name: Blenderēta kafrlaima lapa
+  name: Blenderēta makrutlaima lapa
   type:
   - '&7&oBlakusprodukts'
 CLT_BLENDED_KALE:
@@ -866,7 +866,7 @@ CLT_BOILED_JUNIPER_BERRY:
   type:
   - '&7&oBlakusprodukts'
 CLT_BOILED_KAFFIR_LIME:
-  name: Vārīta kafrlaima lapa
+  name: Vārīta makrutlaima lapa
   type:
   - '&7&oBlakusprodukts'
 CLT_BOILED_KALE:
@@ -1408,7 +1408,7 @@ CLT_BUSH_JUNIPER_BERRY:
   description:
   - Uz krūma tik salds, izžāvēts piparots.
 CLT_BUSH_KAFFIR_LIME:
-  name: Kafrlaima krūms
+  name: Makrutlaima krūms
   type:
   - '&7&oKrūms'
   description:
@@ -2075,7 +2075,7 @@ CLT_CHOPPED_JUNIPER_BERRY:
   type:
   - '&7&oBlakusprodukts'
 CLT_CHOPPED_KAFFIR_LIME:
-  name: Sakapāta kafrlaima lapa
+  name: Sakapāta makrutlaima lapa
   type:
   - '&7&oBlakusprodukts'
 CLT_CHOPPED_KALE:
@@ -2782,7 +2782,7 @@ CLT_FRIED_JUNIPER_BERRY:
   type:
   - '&7&oBlakusprodukts'
 CLT_FRIED_KAFFIR_LIME:
-  name: Cepta kafrlaima lapa
+  name: Cepta makrutlaima lapa
   type:
   - '&7&oBlakusprodukts'
 CLT_FRIED_KALE:
@@ -3369,7 +3369,7 @@ CLT_GRILLED_JUNIPER_BERRY:
   type:
   - '&7&oBlakusprodukts'
 CLT_GRILLED_KAFFIR_LIME:
-  name: Grilēta kafrlaima lapa
+  name: Grilēta makrutlaima lapa
   type:
   - '&7&oBlakusprodukts'
 CLT_GRILLED_KALE:
@@ -3887,7 +3887,7 @@ CLT_GROUND_JUNIPER_BERRY:
   type:
   - '&7&oBlakusprodukts'
 CLT_GROUND_KAFFIR_LIME:
-  name: Samalta kafrlaima lapa
+  name: Samalta makrutlaima lapa
   type:
   - '&7&oBlakusprodukts'
 CLT_GROUND_KALE:
@@ -4194,7 +4194,7 @@ CLT_JUNIPER_BERRY:
   description:
   - Izžāvēts līdz piparotai pilnībai.
 CLT_KAFFIR_LIME:
-  name: Kafrlaima lapa
+  name: Makrutlaima lapa
   type:
   - '&7&oRaža'
   description:
@@ -4606,7 +4606,7 @@ CLT_MASHED_JUNIPER_BERRY:
   type:
   - '&7&oBlakusprodukts'
 CLT_MASHED_KAFFIR_LIME:
-  name: Sagrūsta kafrlaima lapa
+  name: Sagrūsta makrutlaima lapa
   type:
   - '&7&oBlakusprodukts'
 CLT_MASHED_KALE:
@@ -6119,7 +6119,7 @@ CLT_SLICED_JUNIPER_BERRY:
   type:
   - '&7&oBlakusprodukts'
 CLT_SLICED_KAFFIR_LIME:
-  name: Šķēlēs sagriezta kafrlaima lapa
+  name: Šķēlēs sagriezta makrutlaima lapa
   type:
   - '&7&oBlakusprodukts'
 CLT_SLICED_KALE:

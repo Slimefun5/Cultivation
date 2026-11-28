@@ -350,7 +350,7 @@ CLT_BLENDED_JUNIPER_BERRY:
   type:
   - '&7&oSivutuote'
 CLT_BLENDED_KAFFIR_LIME:
-  name: Soseutettu kaffirlimetin lehti
+  name: Soseutettu makrutlimetin lehti
   type:
   - '&7&oSivutuote'
 CLT_BLENDED_KALE:
@@ -866,7 +866,7 @@ CLT_BOILED_JUNIPER_BERRY:
   type:
   - '&7&oSivutuote'
 CLT_BOILED_KAFFIR_LIME:
-  name: Keitetty kaffirlimetin lehti
+  name: Keitetty makrutlimetin lehti
   type:
   - '&7&oSivutuote'
 CLT_BOILED_KALE:
@@ -1408,7 +1408,7 @@ CLT_BUSH_JUNIPER_BERRY:
   description:
   - Pensaassa niin makea, kuivattuna pippurinen.
 CLT_BUSH_KAFFIR_LIME:
-  name: Kaffirlimettipensas
+  name: Makrutlimettipensas
   type:
   - '&7&oPensas'
   description:
@@ -2075,7 +2075,7 @@ CLT_CHOPPED_JUNIPER_BERRY:
   type:
   - '&7&oSivutuote'
 CLT_CHOPPED_KAFFIR_LIME:
-  name: Pilkottu kaffirlimetin lehti
+  name: Pilkottu makrutlimetin lehti
   type:
   - '&7&oSivutuote'
 CLT_CHOPPED_KALE:
@@ -2782,7 +2782,7 @@ CLT_FRIED_JUNIPER_BERRY:
   type:
   - '&7&oSivutuote'
 CLT_FRIED_KAFFIR_LIME:
-  name: Paistettu kaffirlimetin lehti
+  name: Paistettu makrutlimetin lehti
   type:
   - '&7&oSivutuote'
 CLT_FRIED_KALE:
@@ -3369,7 +3369,7 @@ CLT_GRILLED_JUNIPER_BERRY:
   type:
   - '&7&oSivutuote'
 CLT_GRILLED_KAFFIR_LIME:
-  name: Grillattu kaffirlimetin lehti
+  name: Grillattu makrutlimetin lehti
   type:
   - '&7&oSivutuote'
 CLT_GRILLED_KALE:
@@ -3887,7 +3887,7 @@ CLT_GROUND_JUNIPER_BERRY:
   type:
   - '&7&oSivutuote'
 CLT_GROUND_KAFFIR_LIME:
-  name: Jauhettu kaffirlimetin lehti
+  name: Jauhettu makrutlimetin lehti
   type:
   - '&7&oSivutuote'
 CLT_GROUND_KALE:
@@ -4194,7 +4194,7 @@ CLT_JUNIPER_BERRY:
   description:
   - Kuivattu pippuriseen täydellisyyteen.
 CLT_KAFFIR_LIME:
-  name: Kaffirlimetin lehti
+  name: Makrutlimetin lehti
   type:
   - '&7&oSato'
   description:
@@ -4606,7 +4606,7 @@ CLT_MASHED_JUNIPER_BERRY:
   type:
   - '&7&oSivutuote'
 CLT_MASHED_KAFFIR_LIME:
-  name: Muussattu kaffirlimetin lehti
+  name: Muussattu makrutlimetin lehti
   type:
   - '&7&oSivutuote'
 CLT_MASHED_KALE:
@@ -6119,7 +6119,7 @@ CLT_SLICED_JUNIPER_BERRY:
   type:
   - '&7&oSivutuote'
 CLT_SLICED_KAFFIR_LIME:
-  name: Viipaloitu kaffirlimetin lehti
+  name: Viipaloitu makrutlimetin lehti
   type:
   - '&7&oSivutuote'
 CLT_SLICED_KALE:

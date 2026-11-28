@@ -350,7 +350,7 @@ CLT_BLENDED_JUNIPER_BERRY:
   type:
   - '&7&oСтраничен продукт'
 CLT_BLENDED_KAFFIR_LIME:
-  name: Пасиран лист от лайм кафир
+  name: Пасиран лист от лайм макрут
   type:
   - '&7&oСтраничен продукт'
 CLT_BLENDED_KALE:
@@ -866,7 +866,7 @@ CLT_BOILED_JUNIPER_BERRY:
   type:
   - '&7&oСтраничен продукт'
 CLT_BOILED_KAFFIR_LIME:
-  name: Варен лист от лайм кафир
+  name: Варен лист от лайм макрут
   type:
   - '&7&oСтраничен продукт'
 CLT_BOILED_KALE:
@@ -1408,7 +1408,7 @@ CLT_BUSH_JUNIPER_BERRY:
   description:
   - Толкова сладък на храста, пиперлив, когато е изсушен.
 CLT_BUSH_KAFFIR_LIME:
-  name: Храст от лайм кафир
+  name: Храст от лайм макрут
   type:
   - '&7&oХраст'
   description:
@@ -2075,7 +2075,7 @@ CLT_CHOPPED_JUNIPER_BERRY:
   type:
   - '&7&oСтраничен продукт'
 CLT_CHOPPED_KAFFIR_LIME:
-  name: Накълцан лист от лайм кафир
+  name: Накълцан лист от лайм макрут
   type:
   - '&7&oСтраничен продукт'
 CLT_CHOPPED_KALE:
@@ -2782,7 +2782,7 @@ CLT_FRIED_JUNIPER_BERRY:
   type:
   - '&7&oСтраничен продукт'
 CLT_FRIED_KAFFIR_LIME:
-  name: Пържен лист от лайм кафир
+  name: Пържен лист от лайм макрут
   type:
   - '&7&oСтраничен продукт'
 CLT_FRIED_KALE:
@@ -3369,7 +3369,7 @@ CLT_GRILLED_JUNIPER_BERRY:
   type:
   - '&7&oСтраничен продукт'
 CLT_GRILLED_KAFFIR_LIME:
-  name: Лист от лайм кафир на скара
+  name: Лист от лайм макрут на скара
   type:
   - '&7&oСтраничен продукт'
 CLT_GRILLED_KALE:
@@ -3887,7 +3887,7 @@ CLT_GROUND_JUNIPER_BERRY:
   type:
   - '&7&oСтраничен продукт'
 CLT_GROUND_KAFFIR_LIME:
-  name: Смлян лист от лайм кафир
+  name: Смлян лист от лайм макрут
   type:
   - '&7&oСтраничен продукт'
 CLT_GROUND_KALE:
@@ -4194,7 +4194,7 @@ CLT_JUNIPER_BERRY:
   description:
   - Изсушен до пиперливо съвършенство.
 CLT_KAFFIR_LIME:
-  name: Лист от лайм кафир
+  name: Лист от лайм макрут
   type:
   - '&7&oРеколта'
   description:
@@ -4606,7 +4606,7 @@ CLT_MASHED_JUNIPER_BERRY:
   type:
   - '&7&oСтраничен продукт'
 CLT_MASHED_KAFFIR_LIME:
-  name: Намачкан лист от лайм кафир
+  name: Намачкан лист от лайм макрут
   type:
   - '&7&oСтраничен продукт'
 CLT_MASHED_KALE:
@@ -6119,7 +6119,7 @@ CLT_SLICED_JUNIPER_BERRY:
   type:
   - '&7&oСтраничен продукт'
 CLT_SLICED_KAFFIR_LIME:
-  name: Нарязан лист от лайм кафир
+  name: Нарязан лист от лайм макрут
   type:
   - '&7&oСтраничен продукт'
 CLT_SLICED_KALE:

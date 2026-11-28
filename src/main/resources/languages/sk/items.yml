@@ -350,7 +350,7 @@ CLT_BLENDED_JUNIPER_BERRY:
   type:
   - '&7&oVedľajší produkt'
 CLT_BLENDED_KAFFIR_LIME:
-  name: Mixovaný list kafírovej limetky
+  name: Mixovaný list limetky makrut
   type:
   - '&7&oVedľajší produkt'
 CLT_BLENDED_KALE:
@@ -866,7 +866,7 @@ CLT_BOILED_JUNIPER_BERRY:
   type:
   - '&7&oVedľajší produkt'
 CLT_BOILED_KAFFIR_LIME:
-  name: Varený list kafírovej limetky
+  name: Varený list limetky makrut
   type:
   - '&7&oVedľajší produkt'
 CLT_BOILED_KALE:
@@ -1408,7 +1408,7 @@ CLT_BUSH_JUNIPER_BERRY:
   description:
   - Na kri taká sladká, po usušení korenistá.
 CLT_BUSH_KAFFIR_LIME:
-  name: Ker kafírovej limetky
+  name: Ker limetky makrut
   type:
   - '&7&oKer'
   description:
@@ -2075,7 +2075,7 @@ CLT_CHOPPED_JUNIPER_BERRY:
   type:
   - '&7&oVedľajší produkt'
 CLT_CHOPPED_KAFFIR_LIME:
-  name: Nasekaný list kafírovej limetky
+  name: Nasekaný list limetky makrut
   type:
   - '&7&oVedľajší produkt'
 CLT_CHOPPED_KALE:
@@ -2782,7 +2782,7 @@ CLT_FRIED_JUNIPER_BERRY:
   type:
   - '&7&oVedľajší produkt'
 CLT_FRIED_KAFFIR_LIME:
-  name: Vyprážaný list kafírovej limetky
+  name: Vyprážaný list limetky makrut
   type:
   - '&7&oVedľajší produkt'
 CLT_FRIED_KALE:
@@ -3369,7 +3369,7 @@ CLT_GRILLED_JUNIPER_BERRY:
   type:
   - '&7&oVedľajší produkt'
 CLT_GRILLED_KAFFIR_LIME:
-  name: Grilovaný list kafírovej limetky
+  name: Grilovaný list limetky makrut
   type:
   - '&7&oVedľajší produkt'
 CLT_GRILLED_KALE:
@@ -3887,7 +3887,7 @@ CLT_GROUND_JUNIPER_BERRY:
   type:
   - '&7&oVedľajší produkt'
 CLT_GROUND_KAFFIR_LIME:
-  name: Mletý list kafírovej limetky
+  name: Mletý list limetky makrut
   type:
   - '&7&oVedľajší produkt'
 CLT_GROUND_KALE:
@@ -4194,7 +4194,7 @@ CLT_JUNIPER_BERRY:
   description:
   - Usušené do korenistej dokonalosti.
 CLT_KAFFIR_LIME:
-  name: List kafírovej limetky
+  name: List limetky makrut
   type:
   - '&7&oÚroda'
   description:
@@ -4606,7 +4606,7 @@ CLT_MASHED_JUNIPER_BERRY:
   type:
   - '&7&oVedľajší produkt'
 CLT_MASHED_KAFFIR_LIME:
-  name: Roztlačený list kafírovej limetky
+  name: Roztlačený list limetky makrut
   type:
   - '&7&oVedľajší produkt'
 CLT_MASHED_KALE:
@@ -6119,7 +6119,7 @@ CLT_SLICED_JUNIPER_BERRY:
   type:
   - '&7&oVedľajší produkt'
 CLT_SLICED_KAFFIR_LIME:
-  name: Nakrájaný list kafírovej limetky
+  name: Nakrájaný list limetky makrut
   type:
   - '&7&oVedľajší produkt'
 CLT_SLICED_KALE:

@@ -350,7 +350,7 @@ CLT_BLENDED_JUNIPER_BERRY:
   type:
   - '&7&oمحصول جانبی'
 CLT_BLENDED_KAFFIR_LIME:
-  name: برگ لیمو کافیر مخلوط‌شده
+  name: برگ لیمو ماکروت مخلوط‌شده
   type:
   - '&7&oمحصول جانبی'
 CLT_BLENDED_KALE:
@@ -866,7 +866,7 @@ CLT_BOILED_JUNIPER_BERRY:
   type:
   - '&7&oمحصول جانبی'
 CLT_BOILED_KAFFIR_LIME:
-  name: برگ لیمو کافیر آب‌پز
+  name: برگ لیمو ماکروت آب‌پز
   type:
   - '&7&oمحصول جانبی'
 CLT_BOILED_KALE:
@@ -1408,7 +1408,7 @@ CLT_BUSH_JUNIPER_BERRY:
   description:
   - روی بوته بسیار شیرین، و وقتی خشک شود فلفلی.
 CLT_BUSH_KAFFIR_LIME:
-  name: بوته لیمو کافیر
+  name: بوته لیمو ماکروت
   type:
   - '&7&oبوته'
   description:
@@ -2075,7 +2075,7 @@ CLT_CHOPPED_JUNIPER_BERRY:
   type:
   - '&7&oمحصول جانبی'
 CLT_CHOPPED_KAFFIR_LIME:
-  name: برگ لیمو کافیر خردشده
+  name: برگ لیمو ماکروت خردشده
   type:
   - '&7&oمحصول جانبی'
 CLT_CHOPPED_KALE:
@@ -2782,7 +2782,7 @@ CLT_FRIED_JUNIPER_BERRY:
   type:
   - '&7&oمحصول جانبی'
 CLT_FRIED_KAFFIR_LIME:
-  name: برگ لیمو کافیر سرخ‌شده
+  name: برگ لیمو ماکروت سرخ‌شده
   type:
   - '&7&oمحصول جانبی'
 CLT_FRIED_KALE:
@@ -3369,7 +3369,7 @@ CLT_GRILLED_JUNIPER_BERRY:
   type:
   - '&7&oمحصول جانبی'
 CLT_GRILLED_KAFFIR_LIME:
-  name: برگ لیمو کافیر کبابی
+  name: برگ لیمو ماکروت کبابی
   type:
   - '&7&oمحصول جانبی'
 CLT_GRILLED_KALE:
@@ -3887,7 +3887,7 @@ CLT_GROUND_JUNIPER_BERRY:
   type:
   - '&7&oمحصول جانبی'
 CLT_GROUND_KAFFIR_LIME:
-  name: برگ لیمو کافیر کوبیده
+  name: برگ لیمو ماکروت کوبیده
   type:
   - '&7&oمحصول جانبی'
 CLT_GROUND_KALE:
@@ -4194,7 +4194,7 @@ CLT_JUNIPER_BERRY:
   description:
   - تا کمال فلفلی خشک شده.
 CLT_KAFFIR_LIME:
-  name: برگ لیمو کافیر
+  name: برگ لیمو ماکروت
   type:
   - '&7&oمحصول'
   description:
@@ -4606,7 +4606,7 @@ CLT_MASHED_JUNIPER_BERRY:
   type:
   - '&7&oمحصول جانبی'
 CLT_MASHED_KAFFIR_LIME:
-  name: برگ لیمو کافیر پوره‌شده
+  name: برگ لیمو ماکروت پوره‌شده
   type:
   - '&7&oمحصول جانبی'
 CLT_MASHED_KALE:
@@ -6119,7 +6119,7 @@ CLT_SLICED_JUNIPER_BERRY:
   type:
   - '&7&oمحصول جانبی'
 CLT_SLICED_KAFFIR_LIME:
-  name: برگ لیمو کافیر برش‌خورده
+  name: برگ لیمو ماکروت برش‌خورده
   type:
   - '&7&oمحصول جانبی'
 CLT_SLICED_KALE:
