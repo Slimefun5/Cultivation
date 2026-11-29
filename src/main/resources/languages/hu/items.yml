@@ -350,7 +350,7 @@ CLT_BLENDED_JUNIPER_BERRY:
   type:
   - '&7&oMelléktermék'
 CLT_BLENDED_KAFFIR_LIME:
-  name: Turmixolt makrutlime-levél
+  name: Turmixolt kaffirlime-levél
   type:
   - '&7&oMelléktermék'
 CLT_BLENDED_KALE:
@@ -866,7 +866,7 @@ CLT_BOILED_JUNIPER_BERRY:
   type:
   - '&7&oMelléktermék'
 CLT_BOILED_KAFFIR_LIME:
-  name: Főtt makrutlime-levél
+  name: Főtt kaffirlime-levél
   type:
   - '&7&oMelléktermék'
 CLT_BOILED_KALE:
@@ -1408,7 +1408,7 @@ CLT_BUSH_JUNIPER_BERRY:
   description:
   - A bokron édes, szárítva borsos.
 CLT_BUSH_KAFFIR_LIME:
-  name: Makrutlime-bokor
+  name: Kaffirlime-bokor
   type:
   - '&7&oBokor'
   description:
@@ -2075,7 +2075,7 @@ CLT_CHOPPED_JUNIPER_BERRY:
   type:
   - '&7&oMelléktermék'
 CLT_CHOPPED_KAFFIR_LIME:
-  name: Aprított makrutlime-levél
+  name: Aprított kaffirlime-levél
   type:
   - '&7&oMelléktermék'
 CLT_CHOPPED_KALE:
@@ -2782,7 +2782,7 @@ CLT_FRIED_JUNIPER_BERRY:
   type:
   - '&7&oMelléktermék'
 CLT_FRIED_KAFFIR_LIME:
-  name: Sült makrutlime-levél
+  name: Sült kaffirlime-levél
   type:
   - '&7&oMelléktermék'
 CLT_FRIED_KALE:
@@ -3369,7 +3369,7 @@ CLT_GRILLED_JUNIPER_BERRY:
   type:
   - '&7&oMelléktermék'
 CLT_GRILLED_KAFFIR_LIME:
-  name: Grillezett makrutlime-levél
+  name: Grillezett kaffirlime-levél
   type:
   - '&7&oMelléktermék'
 CLT_GRILLED_KALE:
@@ -3887,7 +3887,7 @@ CLT_GROUND_JUNIPER_BERRY:
   type:
   - '&7&oMelléktermék'
 CLT_GROUND_KAFFIR_LIME:
-  name: Őrölt makrutlime-levél
+  name: Őrölt kaffirlime-levél
   type:
   - '&7&oMelléktermék'
 CLT_GROUND_KALE:
@@ -4194,7 +4194,7 @@ CLT_JUNIPER_BERRY:
   description:
   - Borsos tökéletességre szárítva.
 CLT_KAFFIR_LIME:
-  name: Makrutlime-levél
+  name: Kaffirlime-levél
   type:
   - '&7&oTermény'
   description:
@@ -4606,7 +4606,7 @@ CLT_MASHED_JUNIPER_BERRY:
   type:
   - '&7&oMelléktermék'
 CLT_MASHED_KAFFIR_LIME:
-  name: Pépesített makrutlime-levél
+  name: Pépesített kaffirlime-levél
   type:
   - '&7&oMelléktermék'
 CLT_MASHED_KALE:
@@ -6119,7 +6119,7 @@ CLT_SLICED_JUNIPER_BERRY:
   type:
   - '&7&oMelléktermék'
 CLT_SLICED_KAFFIR_LIME:
-  name: Szeletelt makrutlime-levél
+  name: Szeletelt kaffirlime-levél
   type:
   - '&7&oMelléktermék'
 CLT_SLICED_KALE:

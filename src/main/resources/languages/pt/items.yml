@@ -350,7 +350,7 @@ CLT_BLENDED_JUNIPER_BERRY:
   type:
   - '&7&oSubproduto'
 CLT_BLENDED_KAFFIR_LIME:
-  name: Folha de Lima Makrut Triturada
+  name: Folha de Lima Kaffir Triturada
   type:
   - '&7&oSubproduto'
 CLT_BLENDED_KALE:
@@ -866,7 +866,7 @@ CLT_BOILED_JUNIPER_BERRY:
   type:
   - '&7&oSubproduto'
 CLT_BOILED_KAFFIR_LIME:
-  name: Folha de Lima Makrut Cozida
+  name: Folha de Lima Kaffir Cozida
   type:
   - '&7&oSubproduto'
 CLT_BOILED_KALE:
@@ -1408,7 +1408,7 @@ CLT_BUSH_JUNIPER_BERRY:
   description:
   - Tão doce no arbusto, picante depois de seco.
 CLT_BUSH_KAFFIR_LIME:
-  name: Arbusto de Lima Makrut
+  name: Arbusto de Lima Kaffir
   type:
   - '&7&oArbusto'
   description:
@@ -2075,7 +2075,7 @@ CLT_CHOPPED_JUNIPER_BERRY:
   type:
   - '&7&oSubproduto'
 CLT_CHOPPED_KAFFIR_LIME:
-  name: Folha de Lima Makrut Picada
+  name: Folha de Lima Kaffir Picada
   type:
   - '&7&oSubproduto'
 CLT_CHOPPED_KALE:
@@ -2782,7 +2782,7 @@ CLT_FRIED_JUNIPER_BERRY:
   type:
   - '&7&oSubproduto'
 CLT_FRIED_KAFFIR_LIME:
-  name: Folha de Lima Makrut Frita
+  name: Folha de Lima Kaffir Frita
   type:
   - '&7&oSubproduto'
 CLT_FRIED_KALE:
@@ -3369,7 +3369,7 @@ CLT_GRILLED_JUNIPER_BERRY:
   type:
   - '&7&oSubproduto'
 CLT_GRILLED_KAFFIR_LIME:
-  name: Folha de Lima Makrut Grelhada
+  name: Folha de Lima Kaffir Grelhada
   type:
   - '&7&oSubproduto'
 CLT_GRILLED_KALE:
@@ -3887,7 +3887,7 @@ CLT_GROUND_JUNIPER_BERRY:
   type:
   - '&7&oSubproduto'
 CLT_GROUND_KAFFIR_LIME:
-  name: Folha de Lima Makrut Moída
+  name: Folha de Lima Kaffir Moída
   type:
   - '&7&oSubproduto'
 CLT_GROUND_KALE:
@@ -4194,7 +4194,7 @@ CLT_JUNIPER_BERRY:
   description:
   - Seco até à perfeição picante.
 CLT_KAFFIR_LIME:
-  name: Folha de Lima Makrut
+  name: Folha de Lima Kaffir
   type:
   - '&7&oColheita'
   description:
@@ -4606,7 +4606,7 @@ CLT_MASHED_JUNIPER_BERRY:
   type:
   - '&7&oSubproduto'
 CLT_MASHED_KAFFIR_LIME:
-  name: Folha de Lima Makrut Esmagada
+  name: Folha de Lima Kaffir Esmagada
   type:
   - '&7&oSubproduto'
 CLT_MASHED_KALE:
@@ -6119,7 +6119,7 @@ CLT_SLICED_JUNIPER_BERRY:
   type:
   - '&7&oSubproduto'
 CLT_SLICED_KAFFIR_LIME:
-  name: Folha de Lima Makrut Fatiada
+  name: Folha de Lima Kaffir Fatiada
   type:
   - '&7&oSubproduto'
 CLT_SLICED_KALE:

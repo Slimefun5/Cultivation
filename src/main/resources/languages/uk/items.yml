@@ -350,7 +350,7 @@ CLT_BLENDED_JUNIPER_BERRY:
   type:
   - '&7&oПобічний продукт'
 CLT_BLENDED_KAFFIR_LIME:
-  name: Подрібнений лист лайма макрут
+  name: Подрібнений лист кафрського лайма
   type:
   - '&7&oПобічний продукт'
 CLT_BLENDED_KALE:
@@ -866,7 +866,7 @@ CLT_BOILED_JUNIPER_BERRY:
   type:
   - '&7&oПобічний продукт'
 CLT_BOILED_KAFFIR_LIME:
-  name: Варений лист лайма макрут
+  name: Варений лист кафрського лайма
   type:
   - '&7&oПобічний продукт'
 CLT_BOILED_KALE:
@@ -1408,7 +1408,7 @@ CLT_BUSH_JUNIPER_BERRY:
   description:
   - Солодкий на кущі, перцевий у сушеному вигляді.
 CLT_BUSH_KAFFIR_LIME:
-  name: Кущ лайма макрут
+  name: Кущ кафрського лайма
   type:
   - '&7&oКущ'
   description:
@@ -2075,7 +2075,7 @@ CLT_CHOPPED_JUNIPER_BERRY:
   type:
   - '&7&oПобічний продукт'
 CLT_CHOPPED_KAFFIR_LIME:
-  name: Посічений лист лайма макрут
+  name: Посічений лист кафрського лайма
   type:
   - '&7&oПобічний продукт'
 CLT_CHOPPED_KALE:
@@ -2782,7 +2782,7 @@ CLT_FRIED_JUNIPER_BERRY:
   type:
   - '&7&oПобічний продукт'
 CLT_FRIED_KAFFIR_LIME:
-  name: Смажений лист лайма макрут
+  name: Смажений лист кафрського лайма
   type:
   - '&7&oПобічний продукт'
 CLT_FRIED_KALE:
@@ -3369,7 +3369,7 @@ CLT_GRILLED_JUNIPER_BERRY:
   type:
   - '&7&oПобічний продукт'
 CLT_GRILLED_KAFFIR_LIME:
-  name: Лист лайма макрут на грилі
+  name: Лист кафрського лайма на грилі
   type:
   - '&7&oПобічний продукт'
 CLT_GRILLED_KALE:
@@ -3887,7 +3887,7 @@ CLT_GROUND_JUNIPER_BERRY:
   type:
   - '&7&oПобічний продукт'
 CLT_GROUND_KAFFIR_LIME:
-  name: Мелений лист лайма макрут
+  name: Мелений лист кафрського лайма
   type:
   - '&7&oПобічний продукт'
 CLT_GROUND_KALE:
@@ -4194,7 +4194,7 @@ CLT_JUNIPER_BERRY:
   description:
   - Висушені до перцевої досконалості.
 CLT_KAFFIR_LIME:
-  name: Лист лайма макрут
+  name: Лист кафрського лайма
   type:
   - '&7&oУрожай'
   description:
@@ -4606,7 +4606,7 @@ CLT_MASHED_JUNIPER_BERRY:
   type:
   - '&7&oПобічний продукт'
 CLT_MASHED_KAFFIR_LIME:
-  name: Товчений лист лайма макрут
+  name: Товчений лист кафрського лайма
   type:
   - '&7&oПобічний продукт'
 CLT_MASHED_KALE:
@@ -6119,7 +6119,7 @@ CLT_SLICED_JUNIPER_BERRY:
   type:
   - '&7&oПобічний продукт'
 CLT_SLICED_KAFFIR_LIME:
-  name: Нарізаний лист лайма макрут
+  name: Нарізаний лист кафрського лайма
   type:
   - '&7&oПобічний продукт'
 CLT_SLICED_KALE:

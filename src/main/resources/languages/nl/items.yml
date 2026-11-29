@@ -350,7 +350,7 @@ CLT_BLENDED_JUNIPER_BERRY:
   type:
   - '&7&oBijproduct'
 CLT_BLENDED_KAFFIR_LIME:
-  name: Gepureerd makrutlimoenblad
+  name: Gepureerd kaffirlimoenblad
   type:
   - '&7&oBijproduct'
 CLT_BLENDED_KALE:
@@ -866,7 +866,7 @@ CLT_BOILED_JUNIPER_BERRY:
   type:
   - '&7&oBijproduct'
 CLT_BOILED_KAFFIR_LIME:
-  name: Gekookt makrutlimoenblad
+  name: Gekookt kaffirlimoenblad
   type:
   - '&7&oBijproduct'
 CLT_BOILED_KALE:
@@ -1408,7 +1408,7 @@ CLT_BUSH_JUNIPER_BERRY:
   description:
   - Zo zoet aan de struik, peperig als hij gedroogd is.
 CLT_BUSH_KAFFIR_LIME:
-  name: Makrutlimoenstruik
+  name: Kaffirlimoenstruik
   type:
   - '&7&oStruik'
   description:
@@ -2075,7 +2075,7 @@ CLT_CHOPPED_JUNIPER_BERRY:
   type:
   - '&7&oBijproduct'
 CLT_CHOPPED_KAFFIR_LIME:
-  name: Gehakt makrutlimoenblad
+  name: Gehakt kaffirlimoenblad
   type:
   - '&7&oBijproduct'
 CLT_CHOPPED_KALE:
@@ -2782,7 +2782,7 @@ CLT_FRIED_JUNIPER_BERRY:
   type:
   - '&7&oBijproduct'
 CLT_FRIED_KAFFIR_LIME:
-  name: Gebakken makrutlimoenblad
+  name: Gebakken kaffirlimoenblad
   type:
   - '&7&oBijproduct'
 CLT_FRIED_KALE:
@@ -3369,7 +3369,7 @@ CLT_GRILLED_JUNIPER_BERRY:
   type:
   - '&7&oBijproduct'
 CLT_GRILLED_KAFFIR_LIME:
-  name: Gegrild makrutlimoenblad
+  name: Gegrild kaffirlimoenblad
   type:
   - '&7&oBijproduct'
 CLT_GRILLED_KALE:
@@ -3887,7 +3887,7 @@ CLT_GROUND_JUNIPER_BERRY:
   type:
   - '&7&oBijproduct'
 CLT_GROUND_KAFFIR_LIME:
-  name: Gemalen makrutlimoenblad
+  name: Gemalen kaffirlimoenblad
   type:
   - '&7&oBijproduct'
 CLT_GROUND_KALE:
@@ -4194,7 +4194,7 @@ CLT_JUNIPER_BERRY:
   description:
   - Gedroogd tot peperige perfectie.
 CLT_KAFFIR_LIME:
-  name: Makrutlimoenblad
+  name: Kaffirlimoenblad
   type:
   - '&7&oOogst'
   description:
@@ -4606,7 +4606,7 @@ CLT_MASHED_JUNIPER_BERRY:
   type:
   - '&7&oBijproduct'
 CLT_MASHED_KAFFIR_LIME:
-  name: Gestampt makrutlimoenblad
+  name: Gestampt kaffirlimoenblad
   type:
   - '&7&oBijproduct'
 CLT_MASHED_KALE:
@@ -6119,7 +6119,7 @@ CLT_SLICED_JUNIPER_BERRY:
   type:
   - '&7&oBijproduct'
 CLT_SLICED_KAFFIR_LIME:
-  name: Gesneden makrutlimoenblad
+  name: Gesneden kaffirlimoenblad
   type:
   - '&7&oBijproduct'
 CLT_SLICED_KALE:

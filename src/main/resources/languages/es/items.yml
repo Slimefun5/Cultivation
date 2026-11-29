@@ -350,7 +350,7 @@ CLT_BLENDED_JUNIPER_BERRY:
   type:
   - '&7&oSubproducto'
 CLT_BLENDED_KAFFIR_LIME:
-  name: Hoja de lima makrut triturada
+  name: Hoja de lima kaffir triturada
   type:
   - '&7&oSubproducto'
 CLT_BLENDED_KALE:
@@ -866,7 +866,7 @@ CLT_BOILED_JUNIPER_BERRY:
   type:
   - '&7&oSubproducto'
 CLT_BOILED_KAFFIR_LIME:
-  name: Hoja de lima makrut hervida
+  name: Hoja de lima kaffir hervida
   type:
   - '&7&oSubproducto'
 CLT_BOILED_KALE:
@@ -1408,7 +1408,7 @@ CLT_BUSH_JUNIPER_BERRY:
   description:
   - Muy dulce en el arbusto, picante una vez seco.
 CLT_BUSH_KAFFIR_LIME:
-  name: Arbusto de lima makrut
+  name: Arbusto de lima kaffir
   type:
   - '&7&oArbusto'
   description:
@@ -2075,7 +2075,7 @@ CLT_CHOPPED_JUNIPER_BERRY:
   type:
   - '&7&oSubproducto'
 CLT_CHOPPED_KAFFIR_LIME:
-  name: Hoja de lima makrut picada
+  name: Hoja de lima kaffir picada
   type:
   - '&7&oSubproducto'
 CLT_CHOPPED_KALE:
@@ -2782,7 +2782,7 @@ CLT_FRIED_JUNIPER_BERRY:
   type:
   - '&7&oSubproducto'
 CLT_FRIED_KAFFIR_LIME:
-  name: Hoja de lima makrut frita
+  name: Hoja de lima kaffir frita
   type:
   - '&7&oSubproducto'
 CLT_FRIED_KALE:
@@ -3369,7 +3369,7 @@ CLT_GRILLED_JUNIPER_BERRY:
   type:
   - '&7&oSubproducto'
 CLT_GRILLED_KAFFIR_LIME:
-  name: Hoja de lima makrut a la parrilla
+  name: Hoja de lima kaffir a la parrilla
   type:
   - '&7&oSubproducto'
 CLT_GRILLED_KALE:
@@ -3887,7 +3887,7 @@ CLT_GROUND_JUNIPER_BERRY:
   type:
   - '&7&oSubproducto'
 CLT_GROUND_KAFFIR_LIME:
-  name: Hoja de lima makrut molida
+  name: Hoja de lima kaffir molida
   type:
   - '&7&oSubproducto'
 CLT_GROUND_KALE:
@@ -4194,7 +4194,7 @@ CLT_JUNIPER_BERRY:
   description:
   - Secado hasta la perfección picante.
 CLT_KAFFIR_LIME:
-  name: Hoja de lima makrut
+  name: Hoja de lima kaffir
   type:
   - '&7&oCosecha'
   description:
@@ -4606,7 +4606,7 @@ CLT_MASHED_JUNIPER_BERRY:
   type:
   - '&7&oSubproducto'
 CLT_MASHED_KAFFIR_LIME:
-  name: Hoja de lima makrut machacada
+  name: Hoja de lima kaffir machacada
   type:
   - '&7&oSubproducto'
 CLT_MASHED_KALE:
@@ -6119,7 +6119,7 @@ CLT_SLICED_JUNIPER_BERRY:
   type:
   - '&7&oSubproducto'
 CLT_SLICED_KAFFIR_LIME:
-  name: Hoja de lima makrut en rodajas
+  name: Hoja de lima kaffir en rodajas
   type:
   - '&7&oSubproducto'
 CLT_SLICED_KALE:

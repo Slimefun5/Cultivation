@@ -350,7 +350,7 @@ CLT_BLENDED_JUNIPER_BERRY:
   type:
   - '&7&o부산물'
 CLT_BLENDED_KAFFIR_LIME:
-  name: 믹서에 간 마크루트 라임 잎
+  name: 믹서에 간 카피르 라임 잎
   type:
   - '&7&o부산물'
 CLT_BLENDED_KALE:
@@ -866,7 +866,7 @@ CLT_BOILED_JUNIPER_BERRY:
   type:
   - '&7&o부산물'
 CLT_BOILED_KAFFIR_LIME:
-  name: 삶은 마크루트 라임 잎
+  name: 삶은 카피르 라임 잎
   type:
   - '&7&o부산물'
 CLT_BOILED_KALE:
@@ -1408,7 +1408,7 @@ CLT_BUSH_JUNIPER_BERRY:
   description:
   - 덤불에선 달콤하고, 말리면 후추 맛이 나요.
 CLT_BUSH_KAFFIR_LIME:
-  name: 마크루트 라임 덤불
+  name: 카피르 라임 덤불
   type:
   - '&7&o덤불'
   description:
@@ -2075,7 +2075,7 @@ CLT_CHOPPED_JUNIPER_BERRY:
   type:
   - '&7&o부산물'
 CLT_CHOPPED_KAFFIR_LIME:
-  name: 다진 마크루트 라임 잎
+  name: 다진 카피르 라임 잎
   type:
   - '&7&o부산물'
 CLT_CHOPPED_KALE:
@@ -2782,7 +2782,7 @@ CLT_FRIED_JUNIPER_BERRY:
   type:
   - '&7&o부산물'
 CLT_FRIED_KAFFIR_LIME:
-  name: 볶은 마크루트 라임 잎
+  name: 볶은 카피르 라임 잎
   type:
   - '&7&o부산물'
 CLT_FRIED_KALE:
@@ -3369,7 +3369,7 @@ CLT_GRILLED_JUNIPER_BERRY:
   type:
   - '&7&o부산물'
 CLT_GRILLED_KAFFIR_LIME:
-  name: 구운 마크루트 라임 잎
+  name: 구운 카피르 라임 잎
   type:
   - '&7&o부산물'
 CLT_GRILLED_KALE:
@@ -3887,7 +3887,7 @@ CLT_GROUND_JUNIPER_BERRY:
   type:
   - '&7&o부산물'
 CLT_GROUND_KAFFIR_LIME:
-  name: 빻은 마크루트 라임 잎
+  name: 빻은 카피르 라임 잎
   type:
   - '&7&o부산물'
 CLT_GROUND_KALE:
@@ -4194,7 +4194,7 @@ CLT_JUNIPER_BERRY:
   description:
   - 후추 향이 완벽하게 배도록 말렸어요.
 CLT_KAFFIR_LIME:
-  name: 마크루트 라임 잎
+  name: 카피르 라임 잎
   type:
   - '&7&o농산물'
   description:
@@ -4606,7 +4606,7 @@ CLT_MASHED_JUNIPER_BERRY:
   type:
   - '&7&o부산물'
 CLT_MASHED_KAFFIR_LIME:
-  name: 으깬 마크루트 라임 잎
+  name: 으깬 카피르 라임 잎
   type:
   - '&7&o부산물'
 CLT_MASHED_KALE:
@@ -6119,7 +6119,7 @@ CLT_SLICED_JUNIPER_BERRY:
   type:
   - '&7&o부산물'
 CLT_SLICED_KAFFIR_LIME:
-  name: 얇게 썬 마크루트 라임 잎
+  name: 얇게 썬 카피르 라임 잎
   type:
   - '&7&o부산물'
 CLT_SLICED_KALE:

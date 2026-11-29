@@ -350,7 +350,7 @@ CLT_BLENDED_JUNIPER_BERRY:
   type:
   - '&7&oΥποπροϊόν'
 CLT_BLENDED_KAFFIR_LIME:
-  name: Χτυπημένο Φύλλο Λάιμ Μακρούτ
+  name: Χτυπημένο Φύλλο Κάφιρ Λάιμ
   type:
   - '&7&oΥποπροϊόν'
 CLT_BLENDED_KALE:
@@ -866,7 +866,7 @@ CLT_BOILED_JUNIPER_BERRY:
   type:
   - '&7&oΥποπροϊόν'
 CLT_BOILED_KAFFIR_LIME:
-  name: Βραστό Φύλλο Λάιμ Μακρούτ
+  name: Βραστό Φύλλο Κάφιρ Λάιμ
   type:
   - '&7&oΥποπροϊόν'
 CLT_BOILED_KALE:
@@ -1408,7 +1408,7 @@ CLT_BUSH_JUNIPER_BERRY:
   description:
   - Τόσο γλυκό στον θάμνο, πιπεράτο όταν ξεραθεί.
 CLT_BUSH_KAFFIR_LIME:
-  name: Θάμνος Λάιμ Μακρούτ
+  name: Θάμνος Κάφιρ Λάιμ
   type:
   - '&7&oΘάμνος'
   description:
@@ -2075,7 +2075,7 @@ CLT_CHOPPED_JUNIPER_BERRY:
   type:
   - '&7&oΥποπροϊόν'
 CLT_CHOPPED_KAFFIR_LIME:
-  name: Ψιλοκομμένο Φύλλο Λάιμ Μακρούτ
+  name: Ψιλοκομμένο Φύλλο Κάφιρ Λάιμ
   type:
   - '&7&oΥποπροϊόν'
 CLT_CHOPPED_KALE:
@@ -2782,7 +2782,7 @@ CLT_FRIED_JUNIPER_BERRY:
   type:
   - '&7&oΥποπροϊόν'
 CLT_FRIED_KAFFIR_LIME:
-  name: Τηγανητό Φύλλο Λάιμ Μακρούτ
+  name: Τηγανητό Φύλλο Κάφιρ Λάιμ
   type:
   - '&7&oΥποπροϊόν'
 CLT_FRIED_KALE:
@@ -3369,7 +3369,7 @@ CLT_GRILLED_JUNIPER_BERRY:
   type:
   - '&7&oΥποπροϊόν'
 CLT_GRILLED_KAFFIR_LIME:
-  name: Φύλλο Λάιμ Μακρούτ Σχάρας
+  name: Φύλλο Κάφιρ Λάιμ Σχάρας
   type:
   - '&7&oΥποπροϊόν'
 CLT_GRILLED_KALE:
@@ -3887,7 +3887,7 @@ CLT_GROUND_JUNIPER_BERRY:
   type:
   - '&7&oΥποπροϊόν'
 CLT_GROUND_KAFFIR_LIME:
-  name: Αλεσμένο Φύλλο Λάιμ Μακρούτ
+  name: Αλεσμένο Φύλλο Κάφιρ Λάιμ
   type:
   - '&7&oΥποπροϊόν'
 CLT_GROUND_KALE:
@@ -4194,7 +4194,7 @@ CLT_JUNIPER_BERRY:
   description:
   - Αποξηραμένο σε πιπεράτη τελειότητα.
 CLT_KAFFIR_LIME:
-  name: Φύλλο Λάιμ Μακρούτ
+  name: Φύλλο Κάφιρ Λάιμ
   type:
   - '&7&oΣοδειά'
   description:
@@ -4606,7 +4606,7 @@ CLT_MASHED_JUNIPER_BERRY:
   type:
   - '&7&oΥποπροϊόν'
 CLT_MASHED_KAFFIR_LIME:
-  name: Πολτοποιημένο Φύλλο Λάιμ Μακρούτ
+  name: Πολτοποιημένο Φύλλο Κάφιρ Λάιμ
   type:
   - '&7&oΥποπροϊόν'
 CLT_MASHED_KALE:
@@ -6119,7 +6119,7 @@ CLT_SLICED_JUNIPER_BERRY:
   type:
   - '&7&oΥποπροϊόν'
 CLT_SLICED_KAFFIR_LIME:
-  name: Φύλλο Λάιμ Μακρούτ σε Φέτες
+  name: Φύλλο Κάφιρ Λάιμ σε Φέτες
   type:
   - '&7&oΥποπροϊόν'
 CLT_SLICED_KALE:

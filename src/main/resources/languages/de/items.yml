@@ -350,7 +350,7 @@ CLT_BLENDED_JUNIPER_BERRY:
   type:
   - '&7&oNebenprodukt'
 CLT_BLENDED_KAFFIR_LIME:
-  name: Püriertes Makrutlimettenblatt
+  name: Püriertes Kaffirlimettenblatt
   type:
   - '&7&oNebenprodukt'
 CLT_BLENDED_KALE:
@@ -866,7 +866,7 @@ CLT_BOILED_JUNIPER_BERRY:
   type:
   - '&7&oNebenprodukt'
 CLT_BOILED_KAFFIR_LIME:
-  name: Gekochtes Makrutlimettenblatt
+  name: Gekochtes Kaffirlimettenblatt
   type:
   - '&7&oNebenprodukt'
 CLT_BOILED_KALE:
@@ -1408,7 +1408,7 @@ CLT_BUSH_JUNIPER_BERRY:
   description:
   - Am Strauch so süß, getrocknet so pfeffrig.
 CLT_BUSH_KAFFIR_LIME:
-  name: Makrutlimettenstrauch
+  name: Kaffirlimettenstrauch
   type:
   - '&7&oStrauch'
   description:
@@ -2075,7 +2075,7 @@ CLT_CHOPPED_JUNIPER_BERRY:
   type:
   - '&7&oNebenprodukt'
 CLT_CHOPPED_KAFFIR_LIME:
-  name: Gehacktes Makrutlimettenblatt
+  name: Gehacktes Kaffirlimettenblatt
   type:
   - '&7&oNebenprodukt'
 CLT_CHOPPED_KALE:
@@ -2782,7 +2782,7 @@ CLT_FRIED_JUNIPER_BERRY:
   type:
   - '&7&oNebenprodukt'
 CLT_FRIED_KAFFIR_LIME:
-  name: Gebratenes Makrutlimettenblatt
+  name: Gebratenes Kaffirlimettenblatt
   type:
   - '&7&oNebenprodukt'
 CLT_FRIED_KALE:
@@ -3369,7 +3369,7 @@ CLT_GRILLED_JUNIPER_BERRY:
   type:
   - '&7&oNebenprodukt'
 CLT_GRILLED_KAFFIR_LIME:
-  name: Gegrilltes Makrutlimettenblatt
+  name: Gegrilltes Kaffirlimettenblatt
   type:
   - '&7&oNebenprodukt'
 CLT_GRILLED_KALE:
@@ -3887,7 +3887,7 @@ CLT_GROUND_JUNIPER_BERRY:
   type:
   - '&7&oNebenprodukt'
 CLT_GROUND_KAFFIR_LIME:
-  name: Gemahlenes Makrutlimettenblatt
+  name: Gemahlenes Kaffirlimettenblatt
   type:
   - '&7&oNebenprodukt'
 CLT_GROUND_KALE:
@@ -4194,7 +4194,7 @@ CLT_JUNIPER_BERRY:
   description:
   - Getrocknet zu pfeffriger Perfektion.
 CLT_KAFFIR_LIME:
-  name: Makrutlimettenblatt
+  name: Kaffirlimettenblatt
   type:
   - '&7&oErzeugnis'
   description:
@@ -4606,7 +4606,7 @@ CLT_MASHED_JUNIPER_BERRY:
   type:
   - '&7&oNebenprodukt'
 CLT_MASHED_KAFFIR_LIME:
-  name: Gestampftes Makrutlimettenblatt
+  name: Gestampftes Kaffirlimettenblatt
   type:
   - '&7&oNebenprodukt'
 CLT_MASHED_KALE:
@@ -6119,7 +6119,7 @@ CLT_SLICED_JUNIPER_BERRY:
   type:
   - '&7&oNebenprodukt'
 CLT_SLICED_KAFFIR_LIME:
-  name: Geschnittenes Makrutlimettenblatt
+  name: Geschnittenes Kaffirlimettenblatt
   type:
   - '&7&oNebenprodukt'
 CLT_SLICED_KALE:

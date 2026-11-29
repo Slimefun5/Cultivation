@@ -350,7 +350,7 @@ CLT_BLENDED_JUNIPER_BERRY:
   type:
   - '&7&oŠalutinis produktas'
 CLT_BLENDED_KAFFIR_LIME:
-  name: Trintas makruto laimo lapas
+  name: Trintas kafrinio laimo lapas
   type:
   - '&7&oŠalutinis produktas'
 CLT_BLENDED_KALE:
@@ -866,7 +866,7 @@ CLT_BOILED_JUNIPER_BERRY:
   type:
   - '&7&oŠalutinis produktas'
 CLT_BOILED_KAFFIR_LIME:
-  name: Virtas makruto laimo lapas
+  name: Virtas kafrinio laimo lapas
   type:
   - '&7&oŠalutinis produktas'
 CLT_BOILED_KALE:
@@ -1408,7 +1408,7 @@ CLT_BUSH_JUNIPER_BERRY:
   description:
   - Toks saldus ant krūmo, toks pipiriškas išdžiovintas.
 CLT_BUSH_KAFFIR_LIME:
-  name: Makruto laimo krūmas
+  name: Kafrinio laimo krūmas
   type:
   - '&7&oKrūmas'
   description:
@@ -2075,7 +2075,7 @@ CLT_CHOPPED_JUNIPER_BERRY:
   type:
   - '&7&oŠalutinis produktas'
 CLT_CHOPPED_KAFFIR_LIME:
-  name: Kapotas makruto laimo lapas
+  name: Kapotas kafrinio laimo lapas
   type:
   - '&7&oŠalutinis produktas'
 CLT_CHOPPED_KALE:
@@ -2782,7 +2782,7 @@ CLT_FRIED_JUNIPER_BERRY:
   type:
   - '&7&oŠalutinis produktas'
 CLT_FRIED_KAFFIR_LIME:
-  name: Keptas makruto laimo lapas
+  name: Keptas kafrinio laimo lapas
   type:
   - '&7&oŠalutinis produktas'
 CLT_FRIED_KALE:
@@ -3369,7 +3369,7 @@ CLT_GRILLED_JUNIPER_BERRY:
   type:
   - '&7&oŠalutinis produktas'
 CLT_GRILLED_KAFFIR_LIME:
-  name: Grilintas makruto laimo lapas
+  name: Grilintas kafrinio laimo lapas
   type:
   - '&7&oŠalutinis produktas'
 CLT_GRILLED_KALE:
@@ -3887,7 +3887,7 @@ CLT_GROUND_JUNIPER_BERRY:
   type:
   - '&7&oŠalutinis produktas'
 CLT_GROUND_KAFFIR_LIME:
-  name: Maltas makruto laimo lapas
+  name: Maltas kafrinio laimo lapas
   type:
   - '&7&oŠalutinis produktas'
 CLT_GROUND_KALE:
@@ -4194,7 +4194,7 @@ CLT_JUNIPER_BERRY:
   description:
   - Išdžiovintos iki pipiriško tobulumo.
 CLT_KAFFIR_LIME:
-  name: Makruto laimo lapas
+  name: Kafrinio laimo lapas
   type:
   - '&7&oDerlius'
   description:
@@ -4606,7 +4606,7 @@ CLT_MASHED_JUNIPER_BERRY:
   type:
   - '&7&oŠalutinis produktas'
 CLT_MASHED_KAFFIR_LIME:
-  name: Sugrūstas makruto laimo lapas
+  name: Sugrūstas kafrinio laimo lapas
   type:
   - '&7&oŠalutinis produktas'
 CLT_MASHED_KALE:
@@ -6119,7 +6119,7 @@ CLT_SLICED_JUNIPER_BERRY:
   type:
   - '&7&oŠalutinis produktas'
 CLT_SLICED_KAFFIR_LIME:
-  name: Pjaustytas makruto laimo lapas
+  name: Pjaustytas kafrinio laimo lapas
   type:
   - '&7&oŠalutinis produktas'
 CLT_SLICED_KALE:
