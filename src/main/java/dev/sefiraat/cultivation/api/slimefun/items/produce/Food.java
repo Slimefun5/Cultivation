@@ -5,6 +5,7 @@ import dev.sefiraat.cultivation.implementation.slimefun.CultivationStacks;
 import dev.sefiraat.cultivation.implementation.utils.Keys;
 import dev.sefiraat.cultivation.libs.sefilib.itemstacks.Cooldowns;
 import dev.sefiraat.cultivation.libs.sefilib.string.Theme;
+import io.github.thebusybiscuit.slimefun5.utils.compatibility.InventoryCompat;
 import io.github.thebusybiscuit.slimefun5.libraries.dough.data.persistent.PersistentDataAPI;
 import io.github.thebusybiscuit.slimefun5.api.SlimefunAddon;
 import io.github.thebusybiscuit.slimefun5.api.events.PlayerRightClickEvent;
@@ -52,7 +53,7 @@ public class Food extends SimpleSlimefunItem<ItemUseHandler> {
                 } else {
                     PersistentDataAPI.remove(player, Keys.SATIATED);
                 }
-                e.getItem().setAmount(e.getItem().getAmount() - 1);
+                InventoryCompat.consumeHeldItem(player, e.getHand(), 1, false);
                 player.sendMessage(Theme.SUCCESS.apply(Messages.get(player, eatingMessage)));
                 eatingEffects.accept(player);
             }

@@ -2,6 +2,7 @@ package dev.sefiraat.cultivation.implementation.slimefun.tools;
 
 import dev.sefiraat.cultivation.api.interfaces.CultivationCroppable;
 import dev.sefiraat.cultivation.implementation.compat.RefillableUseItem;
+import io.github.thebusybiscuit.slimefun5.utils.compatibility.InventoryCompat;
 import io.github.thebusybiscuit.slimefun5.api.items.ItemGroup;
 import io.github.thebusybiscuit.slimefun5.api.items.SlimefunItem;
 import io.github.thebusybiscuit.slimefun5.api.items.SlimefunItemStack;
@@ -58,7 +59,7 @@ public class CropSticks extends SlimefunItem implements NotPlaceable {
                 CultivationCroppable croppable = (CultivationCroppable) item;
                 player.swingMainHand();
                 if (player.getGameMode() != GameMode.CREATIVE) {
-                    heldItemStack.setAmount(heldItemStack.getAmount() - 1);
+                    InventoryCompat.consumeHeldItem(player, playerRightClickEvent.getHand(), 1, false);
                 }
             }
         };

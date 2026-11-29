@@ -1,6 +1,7 @@
 package dev.sefiraat.cultivation.implementation.slimefun.machines;
 
 import dev.sefiraat.cultivation.libs.sefilib.entity.display.DisplayGroup;
+import io.github.thebusybiscuit.slimefun5.utils.compatibility.InventoryCompat;
 import io.github.thebusybiscuit.slimefun5.api.events.PlayerRightClickEvent;
 import io.github.thebusybiscuit.slimefun5.api.items.ItemGroup;
 import io.github.thebusybiscuit.slimefun5.api.items.SlimefunItem;
@@ -55,7 +56,6 @@ public class RightClickKitchenMachine extends KitchenRecipeMachineSimple {
 
         Location location = block.getLocation().clone().add(0.5, 1, 0.5);
         location.getWorld().dropItem(location, result);
-        itemStack.setAmount(itemStack.getAmount() - 1);
-
+        InventoryCompat.consumeHeldItem(event.getPlayer(), event.getHand(), 1, false);
     }
 }
