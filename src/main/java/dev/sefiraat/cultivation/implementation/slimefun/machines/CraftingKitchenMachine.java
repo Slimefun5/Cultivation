@@ -127,7 +127,7 @@ public class CraftingKitchenMachine extends KitchenRecipeMachineComplex {
                         if (isBucket(inputItem)) {
                             inputItem.setType(Material.BUCKET);
                         } else {
-                            inputItem.setAmount(inputItem.getAmount() - 1);
+                            menu.consumeItem(inputSlot);
                         }
                     }
                     p.sendMessage(Theme.SUCCESS.apply(Messages.get(p, "kitchen.cooked", "Tasty!")));

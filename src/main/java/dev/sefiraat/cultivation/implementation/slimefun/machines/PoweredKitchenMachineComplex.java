@@ -149,7 +149,7 @@ public class PoweredKitchenMachineComplex extends KitchenRecipeMachineComplex im
                         if (isBucket(inputItem) && !(SlimefunItem.getByItem(inputItem) instanceof ByProduct)) {
                             inputItem.setType(Material.BUCKET);
                         } else {
-                            inputItem.setAmount(inputItem.getAmount() - 1);
+                            menu.consumeItem(inputSlot);
                         }
                     }
                     p.sendMessage(Theme.SUCCESS.apply(Messages.get(p, "kitchen.cooked", "Tasty!")));

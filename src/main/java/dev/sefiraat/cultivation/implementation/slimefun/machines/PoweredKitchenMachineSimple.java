@@ -148,7 +148,7 @@ public class PoweredKitchenMachineSimple extends KitchenRecipeMachineSimple impl
                     }
 
                     menu.pushItem(result, OUTPUT_SLOT);
-                    itemStack.setAmount(itemStack.getAmount() - 1);
+                    menu.consumeItem(INPUT_SLOT);
                     removeCharge(menu.getLocation(), powerRequirement);
                     p.sendMessage(Theme.SUCCESS.apply(Messages.get(p, "kitchen.cooked", "Tasty!")));
                     return false;
