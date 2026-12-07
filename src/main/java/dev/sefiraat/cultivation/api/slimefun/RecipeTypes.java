@@ -47,7 +47,7 @@ public final class RecipeTypes {
                 "Cultivation Bush"
             )
         )
-    );
+    ).markObtainedInWorld();
 
     @Nonnull
     public static final RecipeType TREE = new RecipeType(
@@ -61,7 +61,7 @@ public final class RecipeTypes {
                 "Cultivation Tree"
             )
         )
-    );
+    ).markObtainedInWorld();
 
     @Nonnull
     public static final RecipeType TRADING_FARMER = new RecipeType(
@@ -75,7 +75,7 @@ public final class RecipeTypes {
                 "farming villager."
             )
         )
-    );
+    ).markObtainedInWorld();
 
     @Nonnull
     public static final RecipeType TRADING_FLETCHER = new RecipeType(
@@ -89,7 +89,7 @@ public final class RecipeTypes {
                 "fletching villager."
             )
         )
-    );
+    ).markObtainedInWorld();
 
     @Nonnull
     public static final RecipeType MOB = new RecipeType(
@@ -103,7 +103,7 @@ public final class RecipeTypes {
                 "the following mob(s)."
             )
         )
-    );
+    ).markObtainedInWorld();
 
     @Nonnull
     public static final RecipeType PLANT_BREEDING = new RecipeType(
@@ -125,7 +125,7 @@ public final class RecipeTypes {
                 "two plants CANNOT breed."
             )
         )
-    );
+    ).markObtainedInWorld();
 
     @Nonnull
     public static final RecipeType VANILLA_DROP = new RecipeType(
@@ -136,7 +136,7 @@ public final class RecipeTypes {
             "World Drop",
             ImmutableList.of("Drops from blocks when broken in the world.")
         )
-    );
+    ).markObtainedInWorld();
 
     @Nonnull
     public static final RecipeType BUCKETING = new RecipeType(
@@ -147,7 +147,7 @@ public final class RecipeTypes {
             "World Drop",
             ImmutableList.of("Drops from the world when using a bucket.")
         )
-    );
+    ).markObtainedInWorld();
 
     @Nonnull
     public static final RecipeType CHOPPED = new RecipeType(
