@@ -7,7 +7,7 @@ Wandering Traders sell notes on breeding pairs. The plants are display entities,
 
 | Cultivation | Slimefun5 | Minecraft |
 |---|---|---|
-| UNOFFICIAL | 5.3.3+ | 1.19.4 to 26.x |
+| UNOFFICIAL | 5.3.3.8+ | 1.19.4 to 26.x |
 
 Download the latest release and place it in your server's `plugins/` folder. Slimefun5 must be installed first. On a
 server older than 1.19.4 Cultivation logs one line and disables itself.
